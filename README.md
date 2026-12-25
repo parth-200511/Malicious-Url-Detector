@@ -13,7 +13,7 @@ A modern, intelligent web application that uses Random Forest machine learning t
 
 **Author:** Parth Shivhare  
 **Student ID:** 2304921540114  
-**Course:** Network Security
+**Course:** B.Tech (CS Data Science)
 
 ---
 
@@ -378,7 +378,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Student ID: 2304921540114
 - GitHub: [@md-hameem](https://github.com/md-hameem)
 - Repository: [Malicious-URL-Detection-Using-Machine-Learning](https://github.com/md-hameem/Malicious-URL-Detection-Using-Machine-Learning)
-- Course: Network Security
+- Course: B.Tech (CS Data Science)
 
 ---
 
@@ -387,7 +387,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Dataset**: [Malicious URLs Dataset](https://www.kaggle.com/datasets/sid321axn/malicious-urls-dataset) by Siddhant Baldota
 - **Data Sources**: ISCX URL 2016, PhishTank, PhishStorm, Malware Domain List
 - **Frameworks**: Streamlit, scikit-learn, Plotly
-- **Course**: Network Security
+- **Course**: B.Tech (CS Data Science)
 
 ---
 

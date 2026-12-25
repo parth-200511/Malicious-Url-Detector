@@ -355,7 +355,7 @@ def main():
             """
             **Parth Shivhare**  
             Student ID: 2304921540114  
-            Network Security Course
+            B.Tech (CS Data Science) Course
             """
         )
     
@@ -513,7 +513,7 @@ def main():
         """
         <div style='text-align: center; color: #666;'>
             <p>🔒 <strong>Malicious URL Detection System</strong> | Powered by Random Forest ML</p>
-            <p>Network Security Course Project | Parth Shivhare (2304921540114)</p>
+            <p>B.Tech (CS Data Science) Course Project | Parth Shivhare (2304921540114)</p>
         </div>
         """,
         unsafe_allow_html=True

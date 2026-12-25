@@ -4,14 +4,14 @@ PROJECT REPORT SOURCE DOCUMENT
 PROJECT TITLE: Malicious URL Detection Using Machine Learning
 AUTHOR: Parth Shivhare
 STUDENT ID: 2304921540114
-COURSE: Network Security
+COURSE: B.Tech (CS Data Science)
 DATE: December 9, 2025
 REPOSITORY: https://github.com/md-hameem/Malicious-URL-Detection-Using-Machine-Learning
 ================================================================================
 
 1. EXECUTIVE SUMMARY
 --------------------------------------------------------------------------------
-This project implements a robust, real-time Malicious URL Detection System designed to identify and mitigate web-based threats such as phishing, malware distribution, and defacement. Leveraging a Random Forest Machine Learning model trained on a massive dataset of over 650,000 URLs, the system achieves a prediction accuracy of approximately 98.5%. Unlike traditional blacklist-based approaches which fail to detect zero-day attacks, this system analyzes the lexical and structural properties of a URL to predict its safety instantly. The solution features a modern, glassmorphism-styled web interface, a comprehensive whitelist override system for 150+ trusted domains, and a rigorous automated testing suite, making it a practical tool for enhancing network security.
+This project implements a robust, real-time Malicious URL Detection System designed to identify and mitigate web-based threats such as phishing, malware distribution, and defacement. Leveraging a Random Forest Machine Learning model trained on a massive dataset of over 650,000 URLs, the system achieves a prediction accuracy of approximately 98.5%. Unlike traditional blacklist-based approaches which fail to detect zero-day attacks, this system analyzes the lexical and structural properties of a URL to predict its safety instantly. The solution features a modern, glassmorphism-styled web interface, a comprehensive whitelist override system for 150+ trusted domains, and a rigorous automated testing suite, making it a practical tool for enhancing B.Tech (CS Data Science).
 
 2. PROBLEM STATEMENT
 --------------------------------------------------------------------------------
@@ -164,4 +164,4 @@ E:\NS Final Work\
 
 10. CONCLUSION
 --------------------------------------------------------------------------------
-This project successfully delivers a high-performance, user-friendly solution for Malicious URL Detection. By combining the predictive power of Random Forest with a practical whitelist safety net, it offers a balanced approach to security—minimizing false positives while effectively detecting novel threats. The system's modular architecture, comprehensive testing, and detailed documentation make it a robust foundation for further research and deployment in real-world network security scenarios.
+This project successfully delivers a high-performance, user-friendly solution for Malicious URL Detection. By combining the predictive power of Random Forest with a practical whitelist safety net, it offers a balanced approach to security—minimizing false positives while effectively detecting novel threats. The system's modular architecture, comprehensive testing, and detailed documentation make it a robust foundation for further research and deployment in real-world B.Tech (CS Data Science) scenarios.

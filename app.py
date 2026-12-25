@@ -577,7 +577,7 @@ def main():
                 <h4>👤 Developer</h4>
                 <p><strong>Parth Shivhare</strong></p>
                 <p style='font-size: 0.9rem;'>ID: 2304921540114</p>
-                <p style='font-size: 0.85rem; opacity: 0.8;'>Network Security Course</p>
+                <p style='font-size: 0.85rem; opacity: 0.8;'>B.Tech (CS Data Science) Course</p>
             </div>
         """, unsafe_allow_html=True)
         
@@ -991,7 +991,7 @@ def main():
                 Powered by <strong>Random Forest ML</strong> | Trained on 650K+ URLs
             </p>
             <p style='color: white; opacity: 0.8; font-size: 0.9rem; margin: 0.5rem 0;'>
-                <strong>Network Security Course Project</strong>
+                <strong>B.Tech (CS Data Science) Course Project</strong>
             </p>
             <p style='color: white; opacity: 0.7; font-size: 0.85rem; margin: 1rem 0;'>
                 Parth Shivhare | Student ID: 2304921540114
